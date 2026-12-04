@@ -91,7 +91,7 @@ final class Form
 
     private function getInstitutions(): void
     {
-        $statement = Institution::select()->where('type = ?', $this->type->value);
+        $statement = Institution::select()->where('type = ?', $this->type->value)->orderBy('name');
 
         if ($this->location !== null) {
             $statement->andWhere('seal', $this->location->seal);

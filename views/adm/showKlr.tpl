@@ -4,6 +4,7 @@
     <div class="content klr">
         <header>
             <h1>{% block title %}{{ 'tokei.klr.title'|translateFull(year: year) }}{% endblock %}</h1>
+            <p><a href=""></a></p>
         </header>
 
         {% for product in printer.products %}

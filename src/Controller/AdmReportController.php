@@ -139,7 +139,7 @@ final class AdmReportController extends Controller
             printer: $printer,
             year: $year,
             isPrint: $print === 'print',
-            time: DateTime::now()->getTimestamp(),
+            time: DateTime::now()->getTimestamp()->getSeconds(),
             user: $this->accessControl->user,
         );
     }
