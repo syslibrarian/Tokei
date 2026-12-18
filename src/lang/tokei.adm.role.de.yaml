@@ -25,7 +25,7 @@ tokei:
       can_update_location_desc: ''
       can_update_report: 'Kann Reports bearbeiten/aktualisieren.'
       can_update_report_desc: ''
-      can_update_role: 'Kann Benutzer:innen und Rollen aktualisieren'
+      can_update_role: 'Kann Benutzerrollen aktualisieren'
       can_update_role_desc: ''
       create: 'Rolle anlegen'
       event: 'Veranstaltungen'

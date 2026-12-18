@@ -18,13 +18,13 @@ use Tokei\Extension\Validation\Rules\IsValidOnlineState;
 use Tokei\Model\IsLocated;
 use Tokei\Model\Located;
 use Tokei\Model\Routes;
-use Tokei\Model\Timed;
+use Tokei\Model\TimeRecorded;
 
 #[
     Table(name: 'event'),
     CreatePermission('can_create_event'),
     UpdatePermission('can_update_event', 0),
-    DeletePermission,
+    DeletePermission('can_delete_event'),
     Routes(
         '',
         '/list',
@@ -34,7 +34,7 @@ use Tokei\Model\Timed;
         '/adm/events'
     )
 ]
-final class Event implements Located, Timed
+final class Event implements Located, TimeRecorded
 {
     use IsDatabaseModel;
     use IsLocated;

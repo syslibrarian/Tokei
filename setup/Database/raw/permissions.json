@@ -1,0 +1,104 @@
+{
+  "insert": [
+    {
+      "parentModel": "Tokei\\Model\\User\\Meta\\PermissionGroup",
+      "field": "name",
+      "value": "tokei.adm.role.general",
+      "id": "group_id",
+      "items": [
+        {
+          "name": "can_create_report",
+          "position": 1
+        },
+        {
+          "name": "can_update_report",
+          "position": 2
+        },
+        {
+          "name": "can_close_report",
+          "position": 3
+        },
+        {
+          "name": "can_create_location",
+          "position": 4
+        },
+        {
+          "name": "can_update_location",
+          "position": 5
+        },
+        {
+          "name": "can_update_general",
+          "position": 6
+        },
+        {
+          "name": "can_delete_general",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "parentModel": "Tokei\\Model\\User\\Meta\\PermissionGroup",
+      "field": "name",
+      "value": "tokei.adm.role.event",
+      "id": "group_id",
+      "items": [
+        {
+          "name": "can_create_event",
+          "position": 1
+        },
+        {
+          "name": "can_update_event",
+          "position": 2
+        },
+        {
+          "name": "can_delete_event",
+          "position": 3
+        },
+        {
+          "name": "can_create_institution",
+          "position": 4
+        },
+        {
+          "name": "can_update_institution",
+          "position": 5
+        },
+        {
+          "name": "can_delete_institution",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "parentModel": "Tokei\\Model\\User\\Meta\\PermissionGroup",
+      "field": "name",
+      "value": "tokei.adm.role.admin",
+      "id": "group_id",
+      "items": [
+        {
+          "name": "can_create_user",
+          "position": 1
+        },
+        {
+          "name": "can_update_user",
+          "position": 2
+        },
+        {
+          "name": "can_delete_user",
+          "position": 3
+        },
+        {
+          "name": "can_create_role",
+          "position": 4
+        },
+        {
+          "name": "can_update_role",
+          "position": 5
+        },
+        {
+          "name": "can_delete_role",
+          "position": 6
+        }
+      ]
+    }
+  ]
+}

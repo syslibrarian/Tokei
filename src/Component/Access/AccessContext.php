@@ -6,6 +6,7 @@ namespace Tokei\Component\Access;
 
 enum AccessContext
 {
+    case VIEW;
     case CREATE;
     case UPDATE;
     case DELETE;
@@ -19,7 +20,7 @@ enum AccessContext
         return self::CREATE;
     }
 
-    public static function getClass(object|string $object, ?AccessContext $context = null): string
+    public static function getClass(object|string $object, ?self $context = null): string
     {
         if ($context === null) {
             $context = self::getContext($object);
@@ -29,6 +30,7 @@ enum AccessContext
             self::CREATE => CreatePermission::class,
             self::UPDATE => UpdatePermission::class,
             self::DELETE => DeletePermission::class,
+            self::VIEW => ViewPermission::class,
         };
     }
 }

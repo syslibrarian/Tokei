@@ -22,7 +22,7 @@ use Tokei\Model\Routes;
     Table(name: 'institution'),
     CreatePermission('can_create_institution'),
     UpdatePermission('can_update_institution'),
-    DeletePermission,
+    DeletePermission('can_delete_institution'),
     Routes(
         '',
         '/list-institution',

@@ -17,7 +17,7 @@ use Tokei\Model\Routes;
     Table(name: 'event_template'),
     CreatePermission('can_create_event'),
     UpdatePermission('can_update_event', 0),
-    DeletePermission,
+    DeletePermission('can_delete_event'),
     Routes(
         '',
         '/templates',

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Setup\Table;
+namespace Tokei\Setup\Database\Table;
 
 use Tempest\Database\Enums\DatabaseTextLength;
 use Tempest\Database\MigratesUp;
@@ -26,12 +26,9 @@ class CreateReportTable implements MigratesUp
             ->integer('circulations', default: 0) // KLR/GLD => Ausleihen
             ->integer('visits', default: 0)
             ->integer('visits_manual', default: 0)
-            ->integer('open_hours', default: 0)
-            ->integer('open_library_hours', default: 0)
+            ->varchar('open_hours', default: '')
+            ->varchar('open_library_hours', default: '')
             ->integer('media_packages', default: 0)
-            ->integer('shifts', default: 0)
-            ->integer('covers_received', default: 0)
-            ->integer('covers_given', default: 0)
             ->integer('staff_external', default: 0)
             ->float('staff_external_hours', default: 0)
             ->integer('staff_volunteer', default: 0)

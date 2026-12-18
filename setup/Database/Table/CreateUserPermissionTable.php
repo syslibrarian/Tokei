@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Setup\Table;
+namespace Tokei\Setup\Database\Table;
 
 use Tempest\Database\MigratesUp;
 use Tempest\Database\QueryStatement;

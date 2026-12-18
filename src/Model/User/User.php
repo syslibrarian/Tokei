@@ -25,7 +25,7 @@ use Tokei\Model\Routes;
     Table('user'),
     CreatePermission('can_create_role'),
     UpdatePermission('can_update_role'),
-    DeletePermission,
+    DeletePermission('can_delete_role', super: ''),
     Routes(
         '',
         'list-users',

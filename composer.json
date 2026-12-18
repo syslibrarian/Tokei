@@ -27,7 +27,7 @@
     "autoload": {
         "psr-4": {
             "Tokei\\": "src/",
-            "Setup\\": "setup/"
+            "Tokei\\Setup\\": "setup/"
         },
         "files": [
             "src/functions.php"

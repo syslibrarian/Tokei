@@ -1,0 +1,44 @@
+{
+  "insert": [
+    {
+      "name": "header",
+      "is_system": true,
+      "view_name": "_navigation.twig"
+    },
+    {
+      "name": "footer",
+      "is_system": true,
+      "view_name": "_navigation.twig"
+    },
+    {
+      "name": "adm_header",
+      "is_system": true,
+      "is_admin": true,
+      "view_name": "_navigation.twig"
+    },
+    {
+      "name": "adm_footer",
+      "is_system": true,
+      "is_admin": true,
+      "view_name": "_navigation.twig"
+    },
+    {
+      "name": "adm_general",
+      "is_system": true,
+      "is_admin": true,
+      "view_name": "_navigation.twig"
+    },
+    {
+      "name": "adm_content",
+      "is_system": true,
+      "is_admin": true,
+      "view_name": "_navigation.twig"
+    },
+    {
+      "name": "adm_data",
+      "is_system": true,
+      "is_admin": true,
+      "view_name": "_navigation.twig"
+    }
+  ]
+}

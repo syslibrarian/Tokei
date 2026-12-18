@@ -1,0 +1,16 @@
+{
+  "insert": [
+    {
+      "name": "tokei.adm.role.general",
+      "position": 1
+    },
+    {
+      "name": "tokei.adm.role.event",
+      "position": 2
+    },
+    {
+      "name": "tokei.adm.role.admin",
+      "position": 3
+    }
+  ]
+}

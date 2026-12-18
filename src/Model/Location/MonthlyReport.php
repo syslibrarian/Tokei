@@ -47,9 +47,6 @@ final class MonthlyReport implements Report, Located
     public int $open_hours;
     public int $open_library_hours;
     public int $media_packages;
-    public int $shifts;
-    public int $covers_received;
-    public int $covers_given;
     public int $staff_external;
     public float $staff_external_hours;
     public int $staff_grant;

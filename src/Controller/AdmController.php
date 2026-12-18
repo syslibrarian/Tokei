@@ -33,11 +33,11 @@ use Tokei\Model\Location\Location;
 use Tokei\Model\Location\LocationHelper;
 use Tokei\Model\Location\MonthlyReport;
 use Tokei\Model\Location\ReportHelper;
+use Tokei\Model\User\Meta\PermissionHelper;
 use Tokei\Model\User\Role;
 use Tokei\Model\User\RoleHelper;
 use Tokei\Model\User\User;
 use Tokei\Tool\Pagination\Pagination;
-use Tokei\Tool\Role\Permissions;
 
 use function Tempest\CommandBus\command;
 use function Tempest\Container\get;
@@ -88,8 +88,7 @@ final class AdmController extends Controller
         $this->setActiveItem('general.user_role_add');
 
         $this->checkModel(Role::class);
-        /** @var \Tokei\Tool\Role\Permissions $permissions */
-        $permissions = get(Permissions::class);
+        $permissions = get(PermissionHelper::class);
         $createRole = new CreateRole(
             name: trim($request->get('name', '')),
             permissions: $permissions->buildForCommand($request),
@@ -116,8 +115,7 @@ final class AdmController extends Controller
         $role = Role::select()->where('user_role.id = ?', $id)->with('permissions')->first();
         $this->checkModel($role);
 
-        /** @var \Tokei\Tool\Role\Permissions $permissions */
-        $permissions = get(Permissions::class);
+        $permissions = get(PermissionHelper::class);
         $updateRole = new UpdateRole(
             name: trim($request->get('name', $role->name)),
             permissions: $permissions->buildForCommand($request),

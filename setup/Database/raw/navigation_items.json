@@ -1,0 +1,106 @@
+{
+  "insert": [
+    {
+      "parentModel": "Kami\\Model\\Navigation\\Navigation",
+      "field": "name",
+      "value": "adm_header",
+      "id": "navigation_id",
+      "items": [
+        {
+          "name": "navigation.adm_general",
+          "target": "/adm/",
+          "position": 1,
+          "separator": false
+        },
+        {
+          "name": "navigation.adm_content",
+          "target": "/adm/page/",
+          "position": 2,
+          "separator": false
+        },
+        {
+          "name": "navigation.adm_data",
+          "target": "/adm/data/",
+          "position": 3,
+          "separator": false
+        }
+      ]
+    },
+    {
+      "parentModel": "Kami\\Model\\Navigation\\Navigation",
+      "field": "name",
+      "value": "adm_general",
+      "id": "navigation_id",
+      "items": [
+        {
+          "name": "adm.user_role_list",
+          "target": "/adm/list-roles/",
+          "position": 1,
+          "separator": false
+        },
+        {
+          "name": "adm.user_role_add",
+          "target": "/adm/create-role/",
+          "position": 2,
+          "separator": false
+        },
+        {
+          "name": "adm.user_list",
+          "target": "/adm/list-users/",
+          "position": 3,
+          "separator": false
+        },
+        {
+          "name": "adm.user_add",
+          "target": "/adm/create-user/",
+          "position": 4,
+          "separator": false
+        }
+      ]
+    },
+    {
+      "parentModel": "Kami\\Model\\Navigation\\Navigation",
+      "field": "name",
+      "value": "adm_content",
+      "id": "navigation_id",
+      "items": [
+        {
+          "name": "adm.pages",
+          "target": "/adm/page/",
+          "position": 1,
+          "separator": false
+        },
+        {
+          "name": "adm.page_create",
+          "target": "/adm/page/create/",
+          "position": 2,
+          "separator": true
+        },
+        {
+          "name": "adm.articles",
+          "target": "/adm/article/",
+          "position": 3,
+          "separator": false
+        },
+        {
+          "name": "adm.article_create",
+          "target": "/adm/article/create/",
+          "position": 4,
+          "separator": true
+        },
+        {
+          "name": "adm.topics",
+          "target": "/adm/article/topics/",
+          "position": 5,
+          "separator": false
+        },
+        {
+          "name": "adm.topic_create",
+          "target": "/adm/article/create-topic/",
+          "position": 6,
+          "separator": true
+        }
+      ]
+    }
+  ]
+}
